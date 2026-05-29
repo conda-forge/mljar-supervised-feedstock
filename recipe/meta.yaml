@@ -1,5 +1,5 @@
 {% set name = "mljar-supervised" %}
-{% set version = "1.2.2" %}
+{% set version = "1.3.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 0b22d69fb37dda8c1cfebf93363b2c575dbd6c4ae43dc6ebeb58130e24738763
+  sha256: 9243b85cafc07a230730706ad9db8c2e0f89b9c56acdf240636b4de620469331
 
 build:
   number: 0
